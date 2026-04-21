@@ -77,24 +77,24 @@ export function ContactSection() {
               <div className="space-y-4">
                 {/* Email */}
                 <a
-                  href="mailto:julien@melangedigital.co"
+                  href="mailto:maria@melangedigital.co"
                   className="flex items-center gap-4 text-white/70 hover:text-white transition-colors duration-300"
                 >
                   <div className="p-3 bg-white/10 rounded-xl group-hover:bg-white/15 transition">
                     <Mail size={20} />
                   </div>
-                  <span className="text-lg">julien@melangedigital.co</span>
+                  <span className="text-lg">maria@melangedigital.co</span>
                 </a>
 
                 {/* Phone */}
                 <a
-                  href="tel:+971528008051"
+                  href="tel:+260 763108811"
                   className="flex items-center gap-4 text-white/70 hover:text-white transition-colors duration-300"
                 >
                   <div className="p-3 bg-white/10 rounded-xl group-hover:bg-white/15 transition">
                     <Phone size={20} />
                   </div>
-                  <span className="text-lg">+971 52 800 8051</span>
+                  <span className="text-lg">+260 763108811 </span>
                 </a>
               </div>
             </div>

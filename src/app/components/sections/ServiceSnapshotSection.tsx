@@ -68,21 +68,21 @@ export function ServiceSnapshotSection() {
 
   const services = [
     {
-      title: "SEO & Local Visibility",
+      title: "Organic Search Authority",
       description:
-        "Sustainable rankings, technical optimisation, and high-intent organic traffic engineered for long-term authority and consistent enquiry generation.",
+        "Technical SEO and authority content built to earn first-page positions in Lusaka's key commercial search terms, putting your business in front of buyers who are actively looking for your services.",
       color: "#D540FF",
     },
     {
-      title: "Google Ads & Paid Acquisition",
+      title: "Paid Search",
       description:
-        "Performance campaigns structured to deliver qualified leads, controlled acquisition costs, and measurable commercial return.",
+        "Google Ads manages every kwacha of Lusaka's spend against business intent, with accurate audience targeting, daily optimisation, and comprehensive cost-per-qualified-lead data.",
       color: "#7F4EFF",
     },
     {
-      title: "Conversion & Lead Systems",
+      title: "Conversion Architecture",
       description:
-        "Landing pages, funnels, and tracking frameworks designed to transform traffic into pipeline value and real business revenue.",
+        "Conversion systems that make every visitor more valuable, including landing page design, lead capture architecture, and CRO frameworks designed particularly to turn qualified search traffic into signed business.",
       color: "#3858FF",
     },
   ];
@@ -108,14 +108,13 @@ export function ServiceSnapshotSection() {
           id="Work"
         >
           <h2 className="text-[42px] md:text-[56px] lg:text-[68px] font-bold text-white mb-6 leading-[1.05] tracking-tight">
-            Our Digital Marketing Dubai Services &{" "}
+            Best Digital Marketing Agency in Lusaka, {" "}
             <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
               Growth Stack
             </span>
           </h2>
           <p className="text-[18px] md:text-[20px] lg:text-[22px] text-[#CBD5E1] leading-relaxed max-w-3xl mx-auto">
-            Everything required to build visibility, acquire customers, and
-            scale efficiently in competitive UAE markets.{" "}
+            From organic search visibility to paid lead generation and conversion techniques designed specifically for the competitive African market.{" "}
           </p>
         </div>
 

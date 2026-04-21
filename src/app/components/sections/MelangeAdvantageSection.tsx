@@ -4,25 +4,31 @@ import { PrimaryButton } from '@/app/components/buttons/PrimaryButton';
 
 const advantages = [
   {
-    title: 'Commercial Intent Planning',
-    description: 'Keyword and acquisition strategy built around real buyer behaviour in Dubai, not informational traffic that fails to convert.',
+    title: 'Intent-Led Acquisition for Zambia',
+    description: "Every keyword and every paid term is mapped to a specific commercial intent, so your marketing budget targets buyers at the exact moment they're ready to choose a provider.",
     gradient: 'from-[#D540FF] to-[#7F4EFF]'
   },
   {
-    title: 'Search Authority Engine',
-    description: 'Structured SEO systems designed to build durable rankings, topical authority, and long-term visibility in competitive sectors.',
+    title: 'The SEO System That Puts Lusaka Businesses First',
+    description: "Technical SEO, topical content, and local search authority are structured specifically for the market and designed to compound your visibility advantage as the market matures.",
     gradient: 'from-[#7F4EFF] to-[#3858FF]'
   },
   {
-    title: 'Paid Growth That Scales',
-    description: 'Media buying optimised for profitability, efficiency, and sustainable customer acquisition.',
+    title: 'Profitable Paid Media',
+    description: "Google Ads and paid search are structured for profit, not just lead volume. Acquisition costs controlled, quality scores optimised, and every campaign judged by its contribution to revenue, not click-through rate.",
+    gradient: 'from-[#D540FF] to-[#3858FF]'
+  }
+  ,
+  {
+    title: 'Google Ads for Businesses in Lusaka',
+    description: "Paid search is designed for Zambia's market reality, with daily optimization against cost-per-qualified-lead, targeting precision created for Lusaka's buyer demographics, and CPCs tuned to local search volumes.",
     gradient: 'from-[#D540FF] to-[#3858FF]'
   }
 ];
 
 export function MelangeAdvantageSection() {
   const [isVisible, setIsVisible] = useState(false);
-  const [visibleCards, setVisibleCards] = useState<boolean[]>([false, false, false]);
+  const [visibleCards, setVisibleCards] = useState<boolean[]>([false, false, false,false]);
   const [ctaVisible, setCtaVisible] = useState(false);
   const sectionRef = useRef<HTMLElement>(null);
   const cardsRef = useRef<HTMLDivElement>(null);
@@ -51,7 +57,7 @@ export function MelangeAdvantageSection() {
       ([entry]) => {
         if (entry.isIntersecting) {
           // Trigger stagger animation for cards
-          [0, 1, 2].forEach((index) => {
+          [0, 1, 2 , 3].forEach((index) => {
             setTimeout(() => {
               setVisibleCards(prev => {
                 const newState = [...prev];
@@ -64,7 +70,7 @@ export function MelangeAdvantageSection() {
           // Show CTA after all cards
           setTimeout(() => {
             setCtaVisible(true);
-          }, 3 * 180 + 150);
+          }, 4 * 180 + 150);
         }
       },
       { threshold: 0.1, rootMargin: '0px 0px -100px 0px' }
@@ -88,12 +94,12 @@ export function MelangeAdvantageSection() {
         {/* Headline */}
         <div className={`text-center mb-8 lg:mb-12 fade-in-up ${isVisible ? 'visible' : ''}`}>
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-            <span className="text-white">A Smarter Growth Model for </span>
-            <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">Dubai</span>
+            <span className="text-white">The Commercial Growth Model  </span>
+            <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">Lusaka Needs</span>
           </h2>
           
           <p className="text-[18px] md:text-[20px] lg:text-[22px] text-[#CBD5E1] leading-relaxed max-w-3xl mx-auto">
-            We focus on commercial outcomes, qualified lead generation, and sustainable acquisition cost rather than vanity metrics or short-term traffic spikes.
+           Businesses should have access to digital marketing agency that gauges their success using the same metrics as their clients. From the beginning, we base every interaction on those metrics.
           </p>
         </div>
 

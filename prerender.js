@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 function startServer(distPath, port) {
   return new Promise((resolve) => {
     const server = createServer((req, res) => {
-      let urlPath = req.url.replace(/^\/uae\/digital-marketing-agency-dubai\//, "") || "/";
+      let urlPath = req.url.replace(/^\/zambia\/digital-marketing-agency-lusaka\//, "") || "/";
       let filePath = path.join(distPath, urlPath === "/" ? "/index.html" : urlPath);
 
       if (!fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {

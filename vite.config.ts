@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/uae/digital-marketing-agency-dubai/', // Important: sets the subfolder path for all assets
+  base: '/zambia/digital-marketing-agency-lusaka/', // Important: sets the subfolder path for all assets
   plugins: [
     react(),
     tailwindcss(),

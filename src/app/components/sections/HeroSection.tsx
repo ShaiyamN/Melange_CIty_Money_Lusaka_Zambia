@@ -11,7 +11,7 @@ function HeroContainer({ children }: { children: React.ReactNode }) {
       <div className="absolute inset-0 hidden md:block">
         <img
           src={desktopHeroImg}
-          alt="Dubai skyline at dusk - Digital marketing agency Dubai serving UAE businesses with SEO and Google Ads services"
+          alt="Lusaka skyline at dusk - Digital marketing agency Lusaka serving Zambia businesses with SEO and Google Ads services"
           className="w-full h-full object-cover"
           width="1920"
           height="1080"
@@ -23,7 +23,7 @@ function HeroContainer({ children }: { children: React.ReactNode }) {
       <div className="absolute inset-0 md:hidden">
         <img
           src={mobileHeroImg}
-          alt="Dubai skyline - Premier digital marketing services in Dubai UAE"
+          alt="Lusaka skyline - Premier digital marketing services in Lusaka Zambia"
           className="w-full h-full object-cover"
           width="768"
           height="1024"
@@ -72,12 +72,12 @@ export function HeroSection() {
       <HeroHeadline>
         Digital Marketing Agency in{" "}
         <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
-          Dubai
+          Lusaka
         </span>
       </HeroHeadline>
 
       <HeroSubcopy>
-        Mélange Digital is the best digital marketing agency in Dubai, helping ambitious companies generate qualified leads, increase revenue, and scale through SEO, paid media, and conversion-focused strategy built specifically for the UAE market.
+        We help businesses in Lusaka acquire qualified leads and increase revenue with SEO, Google Ads, and conversion strategies. Developing strategies that help Zambian buyers find, compare, and decide.
       </HeroSubcopy>
 
       <HeroActions>
@@ -88,7 +88,7 @@ export function HeroSection() {
             style={{ cursor: "pointer" }}
           >
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -97,7 +97,7 @@ export function HeroSection() {
               </PrimaryButton>
             </a>
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -110,7 +110,7 @@ export function HeroSection() {
           {/* Secondary CTA with trust text */}
           <div className="flex flex-col items-center">
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -122,12 +122,12 @@ export function HeroSection() {
               </PrimaryButton>
             </a>
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >
               <p className="text-xs text-white/60 mt-2 text-center">
-                Speak with our Dubai team
+                Speak with our Lusaka team
               </p>
             </a>
           </div>
@@ -135,10 +135,10 @@ export function HeroSection() {
 
         <MicroLabel className="mt-3 md:mt-6 mb-12 md:mb-0">
           <span className="block spectral-snake">
-            Helping Dubai brands rank for commercial search terms
+            STRUCTURED DIGITAL MARKETING FOR BUSINESSES 
           </span>
           <span className="block mt-1 spectral-snake">
-            that generate real enquiries, not vanity traffic.
+            THAT MEASURE SUCCESS IN REVENUE AND REAL GROWTH.
           </span>
         </MicroLabel>
       </HeroActions>

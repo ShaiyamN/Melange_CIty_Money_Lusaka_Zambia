@@ -4,14 +4,14 @@ import { MobileMenuOverlay } from '@/app/components/sections/MobileMenuOverlay';
 import { HeroSection } from '@/app/components/sections/HeroSection';
 import { TrustStripSection } from '@/app/components/sections/TrustStripSection';
 import { ServiceSnapshotSection } from '@/app/components/sections/ServiceSnapshotSection';
-import { DubaiMarketRealitySection } from '@/app/components/sections/DubaiMarketRealitySection';
+import { LusakaMarketRealitySection } from '@/app/components/sections/LusakaMarketRealitySection';
 import { MelangeAdvantageSection } from '@/app/components/sections/MelangeAdvantageSection';
 import { ProcessMapSection } from '@/app/components/sections/ProcessMapSection';
 import { IndustriesSection } from '@/app/components/sections/IndustriesSection';
 import { SEOAuthoritySection } from '@/app/components/sections/SEOAuthoritySection';
-import { DubaiFAQSection } from '@/app/components/sections/DubaiFAQSection';
+import { LusakaFAQSection } from '@/app/components/sections/LusakaFAQSection';
 import { FinalCTASection } from '@/app/components/sections/FinalCTASection';
-import { DubaiGrowthInsightsSection } from '@/app/components/sections/DubaiGrowthInsightsSection';
+import { LusakaGrowthInsightsSection } from '@/app/components/sections/LusakaGrowthInsightsSection';
 import { CompanyRegistrationSection } from '@/app/components/sections/CompanyRegistrationSection';
 import { Footer } from '@/app/components/sections/Footer';
 import { SEOSchema } from '@/app/components/SEOSchema';
@@ -121,8 +121,8 @@ export default function App() {
       {/* Section 3 - Services & Growth Stack */}
       <ServiceSnapshotSection />
       
-      {/* Section 4 - Dubai Market Reality */}
-      <DubaiMarketRealitySection />
+      {/* Section 4 -  Market Reality */}
+      <LusakaMarketRealitySection />
       
       {/* Section 5 - The Mélange Advantage */}
       <MelangeAdvantageSection />
@@ -137,13 +137,13 @@ export default function App() {
       <SEOAuthoritySection />
       
       {/* Section 9 - FAQ */}
-      <DubaiFAQSection />
+      <LusakaFAQSection />
       
       {/* Section 10 - Final CTA */}
       <FinalCTASection />
       
-      {/* Section 11 - Dubai Growth Insights */}
-      <DubaiGrowthInsightsSection />
+      {/* Section 11 -  Growth Insights */}
+      <LusakaGrowthInsightsSection />
       
       {/* Section 12 - Company Registration */}
       <CompanyRegistrationSection />

@@ -10,7 +10,7 @@ interface FAQItem {
 
 const faqs: FAQItem[] = [
   {
-    question: 'How much does SEO cost in Dubai?',
+    question: 'How much does SEO cost in Lusaka?',
     answer: 'Pricing varies based on competition, scope, and growth objectives, with proposals aligned to realistic timelines and measurable outcomes.',
   },
   {
@@ -22,25 +22,14 @@ const faqs: FAQItem[] = [
     answer: 'Yes. Campaigns are structured for qualified lead generation, cost efficiency, and measurable return.',
   },
   {
-    question: 'Why hire a Dubai-focused partner instead of an offshore team?',
-    answer: 'A local agency understands UAE consumer behaviour, Arabic and English audience nuances, platform preferences, and seasonal trends specific to the Dubai market, which leads to stronger campaign performance.',
+    question: 'Why hire a Lusaka-focused partner instead of an offshore team?',
+    answer: 'Local execution ensures cultural understanding, regulatory awareness, and strategies aligned with real Zambian buyer behaviour.',
   },
   {
     question: 'Do you provide reporting?',
-    answer: 'We provide regular performance reports covering all active channels with clear KPIs, spend breakdowns, conversion data, and strategic recommendations. Clients have full visibility into campaign performance at all times.',
+    answer: 'Every engagement includes transparent tracking and clear performance reporting.',
   },
-  {
-    question: 'Do you offer SEO services to rank on Google in Dubai?',
-    answer: 'Yes. Our Dubai-focused SEO services improve search visibility through technical SEO, high-intent content, on-page structure, and local relevance signals across the Dubai, UAE.',
-  },
-  {
-    question: 'Do you manage Google Ads campaigns in Dubai?',
-    answer: 'Yes. We run high-intent Google Ads campaigns for Dubai businesses across Search, YouTube, Display, and remarketing, built for measurable ROI.',
-  },
-  {
-    question: 'Do you provide website development and conversion optimization?',
-    answer: 'Yes. We design and build high-converting websites and landing pages optimised for Dubai traffic, lead capture, and premium customer acquisition.',
-  },
+  
 ];
 
 function AccordionItem({ item, isVisible }: { item: FAQItem; isVisible: boolean }) {
@@ -88,7 +77,7 @@ function AccordionItem({ item, isVisible }: { item: FAQItem; isVisible: boolean 
   );
 }
 
-export function DubaiFAQSection() {
+export function LusakaFAQSection() {
   const [isVisible, setIsVisible] = useState(false);
   const [visibleQuestions, setVisibleQuestions] = useState<boolean[]>(Array(5).fill(false));
   const [ctaVisible, setCtaVisible] = useState(false);
@@ -155,9 +144,9 @@ export function DubaiFAQSection() {
         {/* Header */}
         <div className={`max-w-4xl mx-auto text-center mb-16 md:mb-20 fade-in-up ${isVisible ? 'visible' : ''}`}>
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-            <span className="text-black">Common Questions About </span>
+            <span className="text-black">Questions About Growing a  </span>
             <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
-              Digital Marketing in Dubai
+              Business Digitally in Lusaka
             </span>
           </h2>
         </div>

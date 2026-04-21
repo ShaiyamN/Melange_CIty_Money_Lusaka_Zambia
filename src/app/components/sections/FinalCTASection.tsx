@@ -82,9 +82,9 @@ export function FinalCTASection() {
             className={`text-5xl md:text-6xl lg:text-7xl font-bold mb-8 leading-tight ${titleVisible ? "opacity-100" : "opacity-0"}`}
             style={{ transition: "opacity 0.5s ease-in-out" }}
           >
-            <span className="text-white">Ready to Scale in </span>
+            <span className="text-white">Ready to Grow Your  </span>
             <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
-              Dubai?
+              Business in Lusaka?
             </span>
           </h2>
 
@@ -92,8 +92,7 @@ export function FinalCTASection() {
             className={`text-xl md:text-2xl text-[#CBD5E1] max-w-3xl mx-auto mb-12 leading-relaxed ${subtitleVisible ? "opacity-100" : "opacity-0"}`}
             style={{ transition: "opacity 0.5s ease-in-out" }}
           >
-            Let's build a structured search and paid growth engine aligned with
-            real commercial outcomes and long-term expansion in the UAE.
+            Let's create a disciplined digital marketing approach for your Lusaka firm that generates qualified leads and establishes the market authority in Africa
           </p>
 
           <div
@@ -101,7 +100,7 @@ export function FinalCTASection() {
             style={{ transition: "opacity 0.5s ease-in-out" }}
           >
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -110,7 +109,7 @@ export function FinalCTASection() {
               </PrimaryButton>
             </a>
             <a
-              href="https://calendly.com/julien-melangedigital/30min"
+              href="https://cal.id/sanket-bolinjkar/discovery-call"
               target="_blank"
               rel="noopener noreferrer"
             >

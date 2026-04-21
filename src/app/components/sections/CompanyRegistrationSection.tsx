@@ -71,7 +71,7 @@ export function CompanyRegistrationSection() {
                     </h2>
                     <div className="w-12 h-[2px] bg-gradient-to-r from-[#D540FF] to-[#7F4EFF]" />
                     <p className="text-sm font-semibold text-gray-600 uppercase tracking-wider mt-3">
-                      United Arab Emirates
+                      Zambia
                     </p>
                   </div>
                 </div>
@@ -82,28 +82,19 @@ export function CompanyRegistrationSection() {
                     Registered Office
                   </p>
                   <p className="text-base lg:text-lg font-semibold text-gray-900 leading-tight mb-2">
-                    SPC Free Zone <span className="text-gray-500 font-normal">(Sharjah, UAE)</span>
+                    Address: <span className="text-gray-500 font-normal">6078A, Great East Road/ Northmead, Lusaka, Lusaka Province, Lusaka 10101, Zambia</span>
                   </p>
-                  <p className="text-sm text-gray-600 leading-relaxed">
-                    Servicing clients in Dubai, Abu Dhabi, and across all seven Emirates
-                  </p>
+                  
                 </div>
 
                 {/* Column 3 — Trust & Contact */}
                 <div className={`space-y-6 fade-in-up ${contactVisible ? 'visible' : ''}`}>
-                  <div>
-                    <p className="text-[10px] font-bold uppercase tracking-[0.15em] mb-3 spectral-drift">
-                      Official Member
-                    </p>
-                    <p className="text-sm text-gray-700 leading-relaxed">
-                      French Chamber of Commerce and Industry (CCI France UAE)
-                    </p>
-                  </div>
+                  
                   
                   {/* CTA Button with Gradient */}
                   <div>
                     <a
-                      href="tel:+971528008051"
+                      href="tel:+260 763108811"
                       className="inline-flex items-center justify-center px-8 py-3.5 rounded-full bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] text-white font-semibold text-sm tracking-wide shadow-[0_8px_32px_rgba(213,64,255,0.4)] transition-all duration-300 hover:shadow-[0_12px_48px_rgba(213,64,255,0.6)] hover:scale-[1.03]"
                     >
                       Call Now

@@ -3,28 +3,28 @@ import { ArrowRight } from 'lucide-react';
 
 const insights = [
   {
-    title: 'SEO in Dubai: What It Costs + What Actually Ranks in 2026',
+    title: 'SEO in Lusaka: What It Costs + What Actually Ranks in 2026',
     link: '#'
   },
   {
-    title: 'Google Ads Dubai: CPC Benchmarks + How to Stay Profitable',
+    title: 'Google Ads Lusaka: CPC Benchmarks + How to Stay Profitable',
     link: '#'
   },
   {
-    title: 'Local SEO Dubai: How to Rank in Maps for Competitive Keywords',
+    title: 'Local SEO Lusaka: How to Rank in Maps for Competitive Keywords',
     link: '#'
   },
   {
-    title: 'Best Digital Marketing Strategy for Dubai Brands',
+    title: 'Best Digital Marketing Strategy for Lusaka Brands',
     link: '#'
   },
   {
-    title: 'How to Choose a Digital Marketing Agency in Dubai',
+    title: 'How to Choose a Digital Marketing Agency in Lusaka',
     link: '#'
   }
 ];
 
-export function DubaiGrowthInsightsSection() {
+export function LusakaGrowthInsightsSection() {
   const [isVisible, setIsVisible] = useState(false);
   const [visibleCards, setVisibleCards] = useState<boolean[]>(Array(5).fill(false));
   const [linkVisible, setLinkVisible] = useState(false);
@@ -92,13 +92,13 @@ export function DubaiGrowthInsightsSection() {
         <div className={`text-center mb-12 lg:mb-16 fade-in-up ${isVisible ? 'visible' : ''}`}>
           <h2 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
             <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
-              Dubai Growth
+              Lusaka Growth
             </span>{' '}
             <span className="text-black">Insights</span>
           </h2>
           
           <p className="text-lg md:text-xl text-black/60 max-w-3xl mx-auto leading-relaxed">
-            Practical guides covering SEO, Google Ads, local visibility, and full-funnel acquisition strategy in Dubai.
+            Practical guides for business owners, covering SEO, Google Ads, conversion strategy, and digital growth insights built around the realities of doing business in Lusaka.
           </p>
         </div>
 

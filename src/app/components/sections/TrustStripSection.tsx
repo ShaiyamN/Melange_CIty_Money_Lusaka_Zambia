@@ -62,7 +62,7 @@ export function TrustStripSection() {
     "Multi-market campaign execution",
     "Performance-driven acquisition strategy",
     "Long-term client relationships",
-    "Registered member — CCI France UAE",
+    "Pan-African execution",
   ];
 
   return (
@@ -94,32 +94,27 @@ export function TrustStripSection() {
             {/* Left side - Main message */}
             <div className={`fade-in-up ${isVisible ? "visible" : ""}`}>
               <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.05] mb-6 md:mb-8">
-                <span className="text-black">Trusted by Growing Brands</span>
+                <span className="text-black">The Lusaka Agency Built</span>
                 <br />
                 <span className="bg-gradient-to-r from-[#D540FF] via-[#7F4EFF] to-[#3858FF] bg-clip-text text-transparent">
-                  Across the UAE
+                  For African Aspirations
                 </span>
               </h2>
 
               <div className="space-y-4 mb-8">
                 <p className="text-lg md:text-xl lg:text-[22px] leading-relaxed text-black/90">
-                  Led in the UAE by Julien R.R Cordon, (regional Director GCC),
-                  Mélange Digital delivers measurable marketing performance for
-                  startups, scale-ups, and established organisations seeking
-                  sustainable growth in competitive markets.{" "}
+                  Mélange Digital brings international digital marketing agency expertise to Lusaka, led locally by Maria Masiri  (Regional Director, Africa), who understands Africa’s business culture, market dynamics, and what it actually takes to grow a business in this city.{" "}
                 </p>
 
                 <p className="text-base md:text-lg text-black/70 leading-relaxed">
-                  Campaigns executed across GCC, United Arab Emirates, and
-                  international markets with focus on qualified leads, revenue
-                  impact, and long-term partnerships.{" "}
+                  We work with companies in Lusaka to develop digital marketing strategies that produce qualified leads, establish brand authority, and increase revenue beyond digital activities.{" "}
                 </p>
               </div>
 
               {/* CTA Button */}
               <div>
                 <a
-                  href="https://calendly.com/julien-melangedigital/30min"
+                  href="https://cal.id/sanket-bolinjkar/discovery-call"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

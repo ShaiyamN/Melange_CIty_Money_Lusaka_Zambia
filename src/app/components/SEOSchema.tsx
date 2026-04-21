@@ -9,26 +9,26 @@ export function SEOSchema() {
       "name": "Mélange Digital",
       "url": "https://melangedigital.com",
       "logo": "https://melangedigital.com/logo.png",
-      "description": "Digital marketing agency in Dubai specializing in SEO, Google Ads, and conversion optimization for UAE businesses.",
+      "description": "Digital marketing agency in Lusaka specializing in SEO, Google Ads, and conversion optimization for Zambia businesses.",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressRegion": "Dubai",
-        "addressCountry": "AE"
+        "addressLocality": "Lusaka",
+        "addressRegion": "Lusaka",
+        "addressCountry": "ZM"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "25.2048",
-        "longitude": "55.2708"
+        "latitude": "-15.4167",
+        "longitude": "28.2833"
       },
       "areaServed": [
         {
           "@type": "City",
-          "name": "Dubai"
+          "name": "Lusaka"
         },
         {
           "@type": "Country",
-          "name": "United Arab Emirates"
+          "name": "Zambia"
         }
       ],
       "sameAs": [
@@ -48,10 +48,10 @@ export function SEOSchema() {
       },
       "areaServed": {
         "@type": "City",
-        "name": "Dubai",
+        "name": "Lusaka",
         "containedIn": {
           "@type": "Country",
-          "name": "United Arab Emirates"
+          "name": "Zambia"
         }
       },
       "hasOfferCatalog": {
@@ -62,7 +62,7 @@ export function SEOSchema() {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "SEO Services Dubai",
+              "name": "SEO Services Lusaka",
               "description": "Sustainable rankings, technical optimisation, and high-intent organic traffic for long-term authority."
             }
           },
@@ -70,7 +70,7 @@ export function SEOSchema() {
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Google Ads Management Dubai",
+              "name": "Google Ads Management Lusaka",
               "description": "Performance campaigns structured to deliver qualified leads and measurable commercial return."
             }
           },
@@ -93,7 +93,7 @@ export function SEOSchema() {
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "How much does SEO cost in Dubai?",
+          "name": "How much does SEO cost in Lusaka?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Pricing varies based on competition, scope, and growth objectives, with proposals aligned to realistic timelines and measurable outcomes."
@@ -117,10 +117,10 @@ export function SEOSchema() {
         },
         {
           "@type": "Question",
-          "name": "Why hire a Dubai-focused partner instead of an offshore team?",
+          "name": "Why hire a Lusaka-focused partner instead of an offshore team?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Local execution ensures cultural understanding, regulatory awareness, and strategies aligned with real UAE buyer behaviour."
+            "text": "Local execution ensures cultural understanding, regulatory awareness, and strategies aligned with real Zambia buyer behaviour."
           }
         },
         {
@@ -138,21 +138,21 @@ export function SEOSchema() {
     const localBusinessSchema = {
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
-      "name": "Mélange Digital - Digital Marketing Agency Dubai",
+      "name": "Mélange Digital - Digital Marketing Agency Lusaka",
       "image": "https://melangedigital.com/logo.png",
-      "description": "Leading digital marketing agency in Dubai specializing in SEO, Google Ads, and conversion optimization. Generate qualified leads and scale your business in the UAE market.",
+      "description": "Leading digital marketing agency in Lusaka specializing in SEO, Google Ads, and conversion optimization. Generate qualified leads and scale your business in the Zambia market.",
       "address": {
         "@type": "PostalAddress",
-        "addressLocality": "Dubai",
-        "addressRegion": "Dubai",
-        "addressCountry": "AE"
+        "addressLocality": "Lusaka",
+        "addressRegion": "Lusaka",
+        "addressCountry": "ZM"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "25.2048",
-        "longitude": "55.2708"
+        "latitude": "-15.4167",
+        "longitude": "28.2833"
       },
-      "url": "https://melangedigital.com/dubai",
+      "url": "https://melangedigital.com/lusaka",
       "priceRange": "$$",
       "openingHours": "Mo-Fr 09:00-18:00"
     };
@@ -171,8 +171,8 @@ export function SEOSchema() {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Dubai",
-          "item": "https://melangedigital.com/dubai"
+          "name": "Lusaka",
+          "item": "https://melangedigital.com/lusaka"
         }
       ]
     };
